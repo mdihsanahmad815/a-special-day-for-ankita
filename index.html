@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21163d">
+  <title>A Special Day for Ankita 💜</title>
+  <style>
+    :root{--ink:#26183d;--muted:#756887;--pink:#f7b9d4;--lilac:#c8b7ff;--cream:#fff9ff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:ui-rounded,"Segoe UI",system-ui,sans-serif;background:linear-gradient(135deg,#fff5fb,#f3edff 55%,#fff8f0);overflow-x:hidden}
+    .stars{position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:31px 31px;z-index:0}
+    .wrap{position:relative;z-index:1}
+    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:44px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#fff 0,transparent 44%),linear-gradient(145deg,#25163e,#47306c 52%,#805a9d);color:white}
+    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.22}
+    .hero:before{width:320px;height:320px;background:#f5a9d0;top:-130px;left:-100px}
+    .hero:after{width:420px;height:420px;background:#a58bff;bottom:-240px;right:-100px}
+    .hero-inner{max-width:760px;position:relative;z-index:1}
+    .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#f6d8ec}
+    h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.8rem,8vw,5.7rem);line-height:1.03;margin:18px 0 12px}
+    .script{font-family:Georgia,serif;font-style:italic;color:#ffd4e9;font-size:clamp(1.15rem,3vw,1.55rem)}
+    .hero p{color:#eee4f8;line-height:1.8;max-width:560px;margin:18px auto 28px}
+    .pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #ffffff55;background:#ffffff16;color:white;text-decoration:none;padding:13px 21px;border-radius:99px;backdrop-filter:blur(10px);transition:.25s}
+    .pill:hover{transform:translateY(-3px);background:#ffffff28}
+    .floating{position:absolute;font-size:clamp(1.2rem,3vw,2rem);animation:float 5s ease-in-out infinite;opacity:.8}
+    .f1{left:12%;top:22%}.f2{right:13%;top:30%;animation-delay:1s}.f3{left:18%;bottom:18%;animation-delay:2s}.f4{right:18%;bottom:16%;animation-delay:1.5s}
+    @keyframes float{50%{transform:translateY(-18px) rotate(8deg)}}
+    section{padding:78px 20px}
+    .section-inner{max-width:1000px;margin:auto}
+    .section-head{text-align:center;margin-bottom:30px}
+    .kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#9a79ba}
+    h2{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.1rem);font-weight:500;margin:10px 0;color:#302047}
+    .lead{color:var(--muted);line-height:1.8;max-width:650px;margin:0 auto}
+    .letter{max-width:760px;margin:auto;padding:clamp(25px,5vw,48px);border:1px solid #eadcf4;border-radius:28px;background:#ffffffbd;box-shadow:0 22px 70px #6a477d12}
+    .letter p{line-height:1.95;color:#594c69}
+    .signature{font-family:Georgia,serif;font-style:italic;color:#9866a8;font-size:1.25rem}
+    .lock-card{max-width:620px;margin:35px auto 0;padding:clamp(24px,5vw,40px);text-align:center;border:1px solid #e9d8f4;border-radius:28px;background:linear-gradient(145deg,#fff,#fbf4ff);box-shadow:0 20px 60px #62447712}
+    .lock-icon{font-size:2.4rem}
+    .code-row{display:flex;gap:10px;max-width:360px;margin:22px auto 0}
+    input{min-width:0;flex:1;border:1px solid #ddcde9;border-radius:14px;padding:14px 16px;font:inherit;text-align:center;letter-spacing:.3em;font-size:1.1rem;outline:none;background:#fff}
+    input:focus{border-color:#9c79c3;box-shadow:0 0 0 4px #bda4d52b}
+    button{border:0;border-radius:14px;padding:14px 20px;background:#553875;color:white;font:inherit;cursor:pointer;transition:.2s}
+    button:hover{transform:translateY(-2px);background:#704b91}
+    #feedback{min-height:24px;color:#a14e82;font-size:.9rem;margin:12px 0 0}
+    .gallery{display:none;margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+    .gallery.show{display:grid;animation:appear .7s ease}
+    @keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .photo{margin:0;border-radius:20px;overflow:hidden;background:white;box-shadow:0 12px 35px #49345b18}
+    .photo img{width:100%;height:310px;object-fit:cover;display:block;transition:transform .5s}
+    .photo:hover img{transform:scale(1.04)}
+    .photo figcaption{padding:12px 14px;color:#766583;font-size:.88rem}
+    .note{text-align:center;color:#82748f;font-size:.83rem;line-height:1.7;margin:24px auto 0;max-width:600px}
+    footer{text-align:center;padding:30px 20px 42px;color:#8c7a98;font-size:.85rem}
+    .confetti{position:fixed;top:-15px;z-index:9;pointer-events:none;animation:fall linear forwards}
+    @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+
+    /* Birthday cake celebration */
+    .cake-section{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 50% 45%,#49316d 0,#211632 48%,#100c20 100%);isolation:isolate}
+    .cake-section:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.55;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#d9b8ff 1px,transparent 1.5px);background-size:73px 73px,113px 113px;background-position:0 0,34px 51px}
+    .cake-section .section-head h2{color:#fff}.cake-section .kicker{color:#e5c5ff}.cake-section .lead{color:#e1d5ef}
+    .celebration-stage{position:relative;min-height:480px;display:grid;place-items:center;margin:26px auto 0;max-width:850px;border:1px solid #ffffff22;border-radius:30px;background:radial-gradient(ellipse at 50% 78%,#a978d52b,transparent 48%),#ffffff08;overflow:hidden}
+    .cake-glow{position:absolute;width:330px;height:110px;bottom:70px;border-radius:50%;background:#d7a7ff30;filter:blur(35px)}
+    .cake{position:relative;width:250px;height:260px;margin-top:30px;filter:drop-shadow(0 18px 20px #08061188);transition:transform .5s}
+    .cake-plate{position:absolute;bottom:8px;left:-30px;width:310px;height:23px;border-radius:50%;background:linear-gradient(#fff2ff,#b8a1c9 48%,#725c87);box-shadow:0 8px 15px #09051288}
+    .cake-layer{position:absolute;left:0;width:250px;border-radius:15px 15px 22px 22px;overflow:hidden;box-shadow:inset 0 -8px 0 #8c3f6966, inset 0 7px 0 #fff8}
+    .cake-layer:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 34px,#fff2 35px 38px)}
+    .cake-bottom{height:83px;bottom:25px;background:linear-gradient(90deg,#a64f83,#e88db7 48%,#a64f83)}
+    .cake-middle{height:76px;bottom:98px;left:13px;width:224px;background:linear-gradient(90deg,#e6a1c8,#ffe0ef 48%,#d27bab)}
+    .cake-top{height:65px;bottom:164px;left:25px;width:200px;border-radius:50% 50% 13px 13px;background:linear-gradient(90deg,#8d5ac0,#c99af0 50%,#8d5ac0)}
+    .icing{position:absolute;z-index:2;left:25px;bottom:210px;width:200px;height:24px;border-radius:50%;background:#fff0f8;box-shadow:0 4px 0 #e6b6d8}
+    .drip{position:absolute;z-index:3;bottom:191px;width:14px;height:24px;background:#fff0f8;border-radius:0 0 10px 10px}
+    .drip.d1{left:52px;height:28px}.drip.d2{left:95px;height:18px}.drip.d3{left:153px;height:27px}.drip.d4{left:190px;height:16px}
+    .candle{position:absolute;z-index:5;left:119px;bottom:229px;width:13px;height:49px;border-radius:5px;background:repeating-linear-gradient(135deg,#fff 0 6px,#c9a1ee 6px 11px);box-shadow:0 0 0 1px #fff5}
+    .flame{position:absolute;left:116px;bottom:277px;width:19px;height:27px;border-radius:50% 50% 45% 45%;background:radial-gradient(ellipse at 50% 70%,#fff9a8 0 18%,#ffb33f 42%,#ff6a35 72%,transparent 74%);filter:drop-shadow(0 0 12px #ffb43e);transform-origin:50% 90%;animation:flicker .7s ease-in-out infinite alternate}
+    @keyframes flicker{to{transform:rotate(7deg) scale(.9);filter:drop-shadow(0 0 18px #ffd36b)}}
+    .cake-half{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+    .cake-half.left{clip-path:inset(0 50% 0 0)}.cake-half.right{clip-path:inset(0 0 0 50%)}
+    .cake.cut .cake-half.left{transform:translate(-55px,8px) rotate(-8deg)}
+    .cake.cut .cake-half.right{transform:translate(55px,8px) rotate(8deg)}
+    .cake.cut .flame{opacity:0;transition:opacity .3s}
+    .cake-decor{position:absolute;inset:0;pointer-events:none}
+    .particle{position:absolute;animation:drift 7s ease-in-out infinite}
+    .particle.gold{color:#ffdc8a;text-shadow:0 0 12px #ffcc67}
+    .particle.flower{color:#f5b5e1;text-shadow:0 0 10px #d88be9}
+    .particle.butterfly{font-size:25px;animation:fly 9s ease-in-out infinite}
+    @keyframes drift{50%{transform:translateY(-25px) rotate(18deg);opacity:.45}}
+    @keyframes fly{0%,100%{transform:translate(0,0) rotate(-10deg)}50%{transform:translate(55px,-45px) rotate(15deg)}}
+    .wish-glow{text-align:center;max-width:650px;margin:22px auto 0;color:#ffe1f3;font-family:Georgia,serif;font-size:clamp(1.2rem,3vw,1.7rem);text-shadow:0 0 18px #e8a5ff88;min-height:2.4em}
+    .cake-actions{text-align:center;margin:22px auto 0}
+    .cake-button{border:1px solid #ffe1ff88;background:linear-gradient(135deg,#a65ac0,#7545a6);box-shadow:0 8px 28px #a65ac055;color:white;border-radius:99px;padding:15px 28px;font-weight:700;letter-spacing:.02em}
+    .cake-button:disabled{opacity:.75;cursor:default;transform:none}
+    .cake-hint{color:#d7c8e8;font-size:.86rem;margin-top:12px}
+    .firework{position:fixed;z-index:20;pointer-events:none;width:6px;height:6px;border-radius:50%;box-shadow:0 0 9px currentColor;animation:firework 1s ease-out forwards}
+    @keyframes firework{0%{transform:scale(.2);opacity:1}100%{transform:scale(14);opacity:0}}
+    @media(max-width:520px){.celebration-stage{min-height:410px}.cake{transform:scale(.85);margin-top:0}.cake.cut{transform:scale(.85)}}
+
+    @media(max-width:520px){.code-row{flex-direction:column}.photo img{height:280px}.hero{min-height:92svh}}
+  
+/* Realistic cake-cutting mini game */
+.cake-section{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 50% 38%,#594078 0,#241936 48%,#100b1d 100%);isolation:isolate}
+.cake-section:before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#e7c4ff 1px,transparent 1.5px);background-size:71px 71px,109px 109px;background-position:0 0,31px 44px;opacity:.48}
+.cake-section .section-head h2{color:#fff}.cake-section .kicker{color:#f1c9ff}.cake-section .lead{color:#e7d9f2}
+.cake-game{max-width:920px;margin:24px auto 0;padding:clamp(14px,3vw,28px);border:1px solid #fff3;border-radius:28px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 25px 80px #07041088;backdrop-filter:blur(10px)}
+.game-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#f4e8ff;font-size:.92rem}
+.game-pill{padding:8px 13px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff24}
+.game-meter{height:8px;background:#ffffff20;border-radius:99px;overflow:hidden;margin:14px 0 4px}
+.game-meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#f3a7d4,#ffdf9a);border-radius:99px;transition:width .2s}
+.cake-playfield{position:relative;min-height:450px;display:grid;place-items:center;overflow:hidden;border-radius:22px;background:radial-gradient(ellipse at 50% 78%,#e7a9ff25,transparent 45%),linear-gradient(180deg,#160f2caa,#27183c88);touch-action:pan-y;user-select:none}
+.cake-playfield:before{content:"";position:absolute;left:10%;right:10%;bottom:48px;height:28px;border-radius:50%;background:#08051277;filter:blur(14px)}
+.cake-table{position:absolute;bottom:30px;width:min(78%,560px);height:28px;border-radius:50%;background:linear-gradient(#e7d6f2,#987da9 55%,#574365);box-shadow:0 14px 25px #08051299}
+.real-cake{position:relative;width:300px;height:285px;transform:translateY(18px);filter:drop-shadow(0 22px 17px #08041188);transition:transform .5s}
+.cake-base{position:absolute;bottom:30px;left:5px;width:290px;height:106px;border-radius:22px 22px 30px 30px;background:linear-gradient(90deg,#a64d78 0%,#f3b5d2 22%,#ffe1eb 48%,#e69abf 76%,#9b426f 100%);box-shadow:inset 0 -12px 0 #813b6355,inset 0 7px 9px #fff8}
+.cake-base:after{content:"";position:absolute;inset:13px 0 auto;height:11px;background:repeating-linear-gradient(90deg,#fff8 0 13px,transparent 13px 26px);opacity:.5}
+.cake-upper{position:absolute;bottom:125px;left:32px;width:236px;height:82px;border-radius:19px 19px 22px 22px;background:linear-gradient(90deg,#8b4d9e,#d5a4e8 25%,#f8e3ff 50%,#d4a0e8 76%,#80448f);box-shadow:inset 0 -9px 0 #75408055,inset 0 7px 8px #fff9}
+.cake-topper{position:absolute;bottom:198px;left:55px;width:190px;height:55px;border-radius:50%;background:radial-gradient(ellipse at 50% 38%,#fff8ff 0 45%,#e9c9f2 68%,#a66db9 100%);box-shadow:inset 0 -8px 0 #a15caa44}
+.icing-drip{position:absolute;bottom:174px;width:19px;height:35px;border-radius:0 0 12px 12px;background:#fff0fa;box-shadow:inset -3px 0 3px #d9a9d1}
+.icing-drip.d1{left:68px;height:31px}.icing-drip.d2{left:111px;height:23px}.icing-drip.d3{left:165px;height:37px}.icing-drip.d4{left:211px;height:25px}
+.cake-berries{position:absolute;bottom:220px;left:91px;width:118px;display:flex;justify-content:space-between;z-index:3}
+.cake-berries i{display:block;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#ffb7d4,#b92d6e 65%,#5f1c4c);box-shadow:0 2px 4px #4b163c}
+.cake-candle{position:absolute;z-index:5;bottom:243px;left:143px;width:14px;height:55px;border-radius:5px;background:repeating-linear-gradient(135deg,#fff8ff 0 7px,#c18bd8 7px 13px);box-shadow:0 0 0 1px #fff8}
+.cake-flame{position:absolute;z-index:6;left:140px;bottom:293px;width:20px;height:29px;border-radius:50% 50% 45% 45%;background:radial-gradient(ellipse at 50% 72%,#fff9c2 0 18%,#ffc04c 43%,#ff703b 73%,transparent 75%);filter:drop-shadow(0 0 12px #ffb84c);transform-origin:50% 90%;animation:flameWaver .55s ease-in-out infinite alternate}
+@keyframes flameWaver{to{transform:rotate(7deg) scale(.88);filter:drop-shadow(0 0 18px #ffd36b)}}
+.cake-cut-line{position:absolute;z-index:8;left:50%;top:12px;height:240px;border-left:2px dashed #fff9;opacity:0;transform:rotate(13deg);pointer-events:none}
+.cake-cut-line.show{opacity:1;animation:cutFlash .8s ease}
+@keyframes cutFlash{0%{opacity:0;transform:rotate(13deg) scaleY(.1)}50%{opacity:1;transform:rotate(13deg) scaleY(1.1)}100%{opacity:.5}}
+.cake-knife{position:absolute;z-index:12;top:17%;left:calc(50% + 105px);font-size:58px;line-height:1;transform:rotate(-35deg);filter:drop-shadow(0 7px 7px #05020b99);pointer-events:none;transition:left .08s linear,top .08s linear;display:none}
+.cake-playfield.cutting{cursor:crosshair}
+.cake-playfield.cutting .cake-knife{display:block}
+.cake-slice{position:absolute;z-index:10;width:42px;height:14px;border-radius:50%;background:linear-gradient(90deg,#f9d5e5,#ad4f83);opacity:0;pointer-events:none}
+.cake-slice.fly{animation:sliceFly .9s ease-out forwards}
+@keyframes sliceFly{to{transform:translate(95px,-80px) rotate(35deg);opacity:1}}
+.cake-decor{position:absolute;inset:0;pointer-events:none}
+.cake-decor span{position:absolute;animation:floatAround 6s ease-in-out infinite}
+.cake-decor .gold{color:#ffe2a1;text-shadow:0 0 12px #ffca67}.cake-decor .flower{color:#f3b8e8;text-shadow:0 0 12px #d58be9}.cake-decor .butterfly{font-size:26px}
+@keyframes floatAround{50%{transform:translateY(-24px) rotate(16deg);opacity:.5}}
+.game-instructions{text-align:center;color:#e8d9f3;margin:16px 0 10px;min-height:24px}
+.game-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.game-btn{border:1px solid #ffe7ff88;background:linear-gradient(135deg,#ad5fc1,#7145a2);box-shadow:0 8px 25px #a65ac044;color:#fff;border-radius:99px;padding:13px 23px;font-weight:750;cursor:pointer}
+.game-btn.secondary{background:#ffffff12;box-shadow:none}
+.game-btn:disabled{opacity:.5;cursor:not-allowed}
+.game-wish{text-align:center;margin:18px auto 0;max-width:650px;min-height:2.4em;color:#ffe2f3;font:clamp(1.15rem,3vw,1.65rem) Georgia,serif;text-shadow:0 0 18px #e8a5ff88}
+.game-confetti{position:fixed;z-index:100;top:-30px;pointer-events:none;animation:confettiDrop 3.5s linear forwards}
+@keyframes confettiDrop{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.game-burst{position:fixed;z-index:99;width:7px;height:7px;border-radius:50%;pointer-events:none;box-shadow:0 0 12px currentColor;animation:burstPop 1s ease-out forwards}
+@keyframes burstPop{to{transform:scale(13);opacity:0}}
+@media(max-width:560px){.cake-playfield{min-height:390px}.real-cake{transform:translateY(22px) scale(.82)}.cake-knife{font-size:45px}.cake-table{bottom:22px}}
+
+
+/* ANKITA PREMIUM EXPERIENCE */
+:root{--night:#10091f;--gold:#f7d58a;--rose:#f6a8d0;--violet:#bda1ff}
+body{background:#10091f;color:#fff}
+.stars{opacity:.45;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#f5c9ff 1px,transparent 1px);background-size:37px 37px,83px 83px;background-position:0 0,20px 31px}
+.hero{background:radial-gradient(ellipse at 50% 20%,#6d397c 0,transparent 48%),radial-gradient(ellipse at 10% 90%,#522b75,transparent 45%),linear-gradient(145deg,#10091f,#241139 58%,#49265b)}
+.hero:before,.hero:after{filter:blur(35px);opacity:.3}
+.hero-inner{padding:35px 24px;border:1px solid #ffffff26;border-radius:34px;background:#ffffff0c;backdrop-filter:blur(18px);box-shadow:0 25px 90px #05020b88}
+.hero h1{color:#fff6ff;text-shadow:0 0 28px #f6a8d088}
+.hero .pill,.premium-btn{border:1px solid #ffe4b477;background:linear-gradient(135deg,#a958a8,#63418e);color:white;border-radius:999px;padding:14px 22px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 10px 30px #8f4c9a44;cursor:pointer;font-weight:700}
+section{position:relative}
+.section-head h2{color:#fff0fb;text-shadow:0 0 25px #c889e555}
+.section-head .lead,.section-head p{color:#d7c5e4}
+#birthday-note,#memories{background:linear-gradient(180deg,#150d25,#1d1030)}
+.letter,.lock-card{color:#f9eefa;background:linear-gradient(145deg,#ffffff18,#ffffff09);border:1px solid #ffffff26;box-shadow:0 25px 75px #05020b66;backdrop-filter:blur(18px)}
+.letter p{color:#f0dfef}
+.signature{color:#f2c1df}
+.lock-card .lead{color:#d8c5e4}
+input{background:#ffffff14;color:#fff;border-color:#ffffff44}
+input::placeholder{color:#cbb9d8}
+button:hover,.premium-btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.photo{background:#281638;border:1px solid #ffffff22;box-shadow:0 15px 40px #05020b88;cursor:zoom-in}
+.photo figcaption{color:#f2dff1}
+.cake-section{background:radial-gradient(ellipse at 50% 0,#522b65,#180e2b 60%,#10091f)}
+.cake-game{border:1px solid #ffffff26}
+footer{color:#c5afcf;background:#10091f}
+.extra-section{padding:76px 20px;background:linear-gradient(180deg,#160d28,#211137)}
+.glass-panel{max-width:920px;margin:0 auto;padding:clamp(22px,4vw,38px);border:1px solid #ffffff25;border-radius:28px;background:linear-gradient(145deg,#ffffff16,#ffffff08);backdrop-filter:blur(18px);box-shadow:0 25px 75px #05020b66}
+.extra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.feature-card{padding:22px;border:1px solid #ffffff20;border-radius:22px;background:#ffffff0c;text-align:center}
+.feature-card .emoji{font-size:2.4rem;display:block;margin-bottom:10px}
+.feature-card h3{color:#ffe5f6;margin:8px 0}
+.feature-card p{color:#d6c3e1;line-height:1.7}
+.envelope{width:min(300px,80vw);height:190px;margin:24px auto 12px;position:relative;cursor:pointer;perspective:800px}
+.env-body{position:absolute;inset:25px 0 0;border-radius:10px;background:linear-gradient(135deg,#e9a6cf,#9865b6);box-shadow:0 15px 35px #05020b88}
+.env-flap{position:absolute;top:25px;left:0;width:100%;height:100px;background:linear-gradient(135deg,#f8c5df,#b47bc7);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:2}
+.envelope.open .env-flap{transform:rotateX(180deg)}
+.wax{position:absolute;z-index:3;top:87px;left:calc(50% - 22px);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#fff0bd,#bd7b35 75%);color:#fff5dc;box-shadow:0 0 20px #ffd77a88;transition:.3s}
+.envelope.open .wax{opacity:0;transform:scale(.4)}
+.letter-reveal{display:none;max-width:700px;margin:25px auto 0;padding:28px;border-radius:22px;background:#fff5f8;color:#58365c;line-height:1.9;box-shadow:0 20px 60px #0006}
+.letter-reveal.show{display:block;animation:appear .8s ease}
+.wish-form{display:flex;gap:10px;max-width:650px;margin:20px auto 0}
+.wish-form input{text-align:left;letter-spacing:normal}
+.wish-star{font-size:28px;display:inline-block;animation:starRise 3.8s ease-out forwards;filter:drop-shadow(0 0 14px #ffdf83)}
+@keyframes starRise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:1}100%{transform:translateY(-230px) scale(1.5);opacity:0}}
+#wish-feedback{min-height:38px;text-align:center;color:#ffe7a8;margin-top:16px}
+.player{display:flex;align-items:center;gap:18px;max-width:620px;margin:0 auto}
+.album{width:104px;height:104px;flex:none;border-radius:24px;background:radial-gradient(circle at 35% 30%,#ffe4a6,#d67fb6 45%,#593a91 75%);display:grid;place-items:center;font-size:2.5rem;box-shadow:0 0 35px #df9ee855}
+.player-info{flex:1;min-width:0}.player-info strong{display:block;color:#fff0f8;font-size:1.1rem}.player-info small{color:#d6c3e1}
+.player-controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.visualizer{height:25px;display:flex;align-items:center;gap:4px;margin-top:8px}
+.visualizer i{width:4px;height:8px;border-radius:9px;background:#f3b3d7;animation:wave .7s ease-in-out infinite alternate}
+.visualizer i:nth-child(2n){animation-delay:.2s}.visualizer i:nth-child(3n){animation-delay:.4s}
+@keyframes wave{to{height:23px}}
+#music-player.playing .visualizer i{animation-play-state:running}#music-player:not(.playing) .visualizer i{animation-play-state:paused}
+#lightbox{position:fixed;inset:0;z-index:300;background:#080411ed;display:none;align-items:center;justify-content:center;padding:20px}
+#lightbox.show{display:flex}
+#lightbox img{max-width:min(92vw,900px);max-height:82vh;object-fit:contain;border-radius:18px;box-shadow:0 20px 80px #000}
+.lightbox-close{position:absolute;right:20px;top:18px;background:#ffffff22}
+#entrance{position:fixed;inset:0;z-index:500;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 45%,#58306e,#1a0d2d 60%,#0b0615);transition:opacity .9s,visibility .9s}
+#entrance.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+.entrance-inner{max-width:620px}
+.gift-3d{font-size:clamp(6rem,20vw,10rem);filter:drop-shadow(0 0 35px #f4a8d6aa);animation:giftFloat 2.8s ease-in-out infinite}
+@keyframes giftFloat{50%{transform:translateY(-16px) rotate(3deg)}}
+#entrance h1{font-size:clamp(2.2rem,8vw,4.5rem);color:#fff0fa}
+#entrance p{color:#e8d5ed;line-height:1.7}
+#entrance .premium-btn{font-size:1rem;padding:17px 28px;margin-top:14px}
+.countdown{font-size:clamp(1.4rem,5vw,2.2rem);font-weight:800;letter-spacing:.08em;color:#ffe2a0;text-align:center;margin:18px 0}
+.petal{position:fixed;z-index:4;top:-30px;pointer-events:none;animation:petalFall linear forwards}
+@keyframes petalFall{to{transform:translate3d(80px,110vh,0) rotate(600deg);opacity:0}}
+.butterfly{position:fixed;z-index:3;pointer-events:none;font-size:24px;animation:butterflyFly 12s linear forwards}
+@keyframes butterflyFly{0%{transform:translate(-10vw,80vh) rotate(-10deg)}50%{transform:translate(45vw,20vh) rotate(15deg)}100%{transform:translate(110vw,60vh) rotate(-10deg);opacity:0}}
+#toast{position:fixed;z-index:600;bottom:22px;left:50%;transform:translateX(-50%);background:#28183e;border:1px solid #ffffff44;color:#fff;padding:12px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .3s}
+#toast.show{opacity:1}
+@media(max-width:560px){section{padding:58px 15px}.hero{padding:26px 15px}.hero-inner{padding:30px 19px;border-radius:26px}.cake-playfield{touch-action:none}.wish-form{flex-direction:column}.player{align-items:flex-start;flex-wrap:wrap}.album{width:78px;height:78px}.code-row{flex-direction:column}.code-row button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Future chapter additions */
+.future-section{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 15% 20%,#8e5bb044,transparent 32%),radial-gradient(circle at 85% 80%,#e58abd33,transparent 34%),linear-gradient(145deg,#160f2b,#34204f 55%,#241735)}
+.future-section .section-head h2{color:#fff}.future-section .kicker{color:#f5c9e6}.future-section .lead{color:#dfd0eb}
+.future-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:30px 0}
+.future-card{position:relative;overflow:hidden;padding:24px;border:1px solid #ffffff25;border-radius:24px;background:linear-gradient(145deg,#ffffff19,#ffffff08);backdrop-filter:blur(16px);box-shadow:0 18px 45px #08051244}
+.future-card:before{content:"";position:absolute;width:140px;height:140px;border-radius:50%;right:-65px;top:-70px;background:#f4b8df22;filter:blur(3px)}
+.future-card .future-icon{font-size:2rem}.future-card h3{margin:12px 0 8px;color:#ffe3f2;font:1.35rem Georgia,serif}.future-card p{margin:0;color:#e0d2eb;line-height:1.75;font-size:.94rem}
+.future-card .year{display:inline-block;margin-top:16px;padding:6px 11px;border:1px solid #f4d4ec55;border-radius:99px;color:#f7d8ec;font-size:.75rem;letter-spacing:.1em}
+.future-console{padding:clamp(22px,4vw,34px);border:1px solid #ffffff2c;border-radius:26px;background:#ffffff10;backdrop-filter:blur(16px);text-align:center}
+.future-tabs{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:20px 0}
+.future-tabs button{border:1px solid #ffffff35;background:#ffffff12;color:#fff;border-radius:99px;padding:11px 17px}
+.future-tabs button[aria-pressed="true"]{background:linear-gradient(120deg,#d47eae,#8862c4);border-color:#fce2f4;box-shadow:0 6px 24px #d47eae44}
+#future-message{min-height:92px;max-width:680px;margin:20px auto;color:#fff0f8;font:clamp(1.15rem,3vw,1.55rem)/1.7 Georgia,serif}
+.future-next{background:linear-gradient(120deg,#e8a5cf,#9b7ad6);color:#28183e;font-weight:800;border-radius:99px;padding:14px 23px}
+.future-quote{margin-top:24px;padding:18px;border-left:2px solid #f4c7e4;text-align:left;color:#e8dced;background:#ffffff0b;border-radius:0 16px 16px 0;line-height:1.7}
+@media(max-width:700px){.future-grid{grid-template-columns:1fr}.future-card{padding:20px}.future-tabs button{flex:1 1 42%;}}
+@media(prefers-reduced-motion:reduce){.future-card,.future-next{transition:none!important}}
+
+  </style>
+</head>
+<body>
+
+<div id="entrance" role="dialog" aria-label="Birthday surprise entrance">
+  <div class="entrance-inner">
+    <div class="gift-3d" aria-hidden="true">🎁</div>
+    <div class="eyebrow">A little magic, made just for you</div>
+    <h1>HAPPY BIRTHDAY<br>ANKITA 💜</h1>
+    <p>A galaxy of smiles, memories and surprises is waiting to bloom.</p>
+    <button class="premium-btn" id="open-surprise">OPEN YOUR SURPRISE 🎁</button>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="lightbox" aria-label="Photo viewer"><button class="lightbox-close" id="close-lightbox" aria-label="Close photo">✕</button><img id="lightbox-img" alt=""></div>
+
+<div class="stars"></div>
+<div class="wrap">
+  <header class="hero">
+    <span class="floating f1">✦</span><span class="floating f2">♡</span>
+    <span class="floating f3">✧</span><span class="floating f4">🌷</span>
+    <div class="hero-inner">
+      <div class="eyebrow">A little celebration made with care</div>
+      <h1>A Special Day<br>for Ankita</h1>
+      <div class="script">Happy Birthday! 🎂</div>
+      <p>Today is all about celebrating you — your bright spirit, your achievements, and all the lovely memories still waiting to happen.</p>
+      <a class="pill" href="#birthday-note">Open your little surprise <span>↓</span></a>
+    </div>
+  </header>
+
+  <section id="birthday-note">
+    <div class="section-inner">
+      <div class="section-head"><div class="kicker">A note from your friend</div><h2>A little birthday wish 💌</h2></div>
+      <article class="letter">
+        <p>Dear Ankita,</p>
+        <p>Happy Birthday! I hope your day is filled with happiness, laughter, and all the little things that make you smile. Keep believing in yourself, keep chasing your dreams, and keep shining in your own way.</p>
+        <p>May the year ahead bring you new adventures, beautiful memories, success in everything you work for, and countless reasons to be proud of yourself. Thank you for being a wonderful friend. Have the loveliest birthday!</p>
+        <p class="signature">With best wishes,</p>
+        <p><strong>Your Bro 💜</strong></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="memories">
+    <div class="section-inner">
+      <div class="section-head"><div class="kicker">A private little surprise</div><h2>Unlock the memories 🔐</h2><p class="lead">Enter the special 3-digit code to open the photo gallery.</p></div>
+      <div class="lock-card">
+        <div class="lock-icon">🎁</div>
+        <h3>One more surprise is waiting…</h3>
+        <p class="lead">A tiny code opens the memory box.</p>
+        <form class="code-row" id="unlock-form">
+          <input id="code" type="password" inputmode="numeric" maxlength="3" placeholder="•••" aria-label="3 digit code" autocomplete="off">
+          <button type="submit">Unlock photos</button>
+        </form>
+        <div id="feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <figure class="photo"><img src="assets/portrait.jpg" alt="Birthday memory portrait"><figcaption>A lovely moment ✨</figcaption></figure>
+        <figure class="photo"><img src="assets/karate-moment.webp" alt="Karate achievement memory"><figcaption>Strength, dedication & achievement 🥋</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-1.jpeg" alt="A shared memory"><figcaption>A memory to keep 💜</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-2.jpeg" alt="A special memory"><figcaption>Keep shining 🌸</figcaption></figure>
+        <figure class="photo"><img src="assets/memory-3.jpeg" alt="A happy memory"><figcaption>Little moments, lovely memories</figcaption></figure>
+      </div>
+      <p class="note">Made especially for Ankita, with warm birthday wishes. 💜</p>
+    </div>
+  </section>
+
+  
+<section class="cake-section" id="cake-celebration">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="kicker">A little birthday game</div>
+      <h2>Let’s Cut the Birthday Cake 🎂</h2>
+      <p class="lead">A special little celebration, made just for you, Bestie!</p>
+    </div>
+    <div class="cake-game">
+      <div class="game-top">
+        <span class="game-pill">🎮 Cake Cutting Challenge</span>
+        <span class="game-pill" id="cake-score">Slices: 0 / 1</span>
+      </div>
+      <div class="game-meter"><span id="cake-progress"></span></div>
+      <div class="cake-playfield" id="cake-playfield">
+        <div class="cake-decor" aria-hidden="true">
+          <span class="gold" style="left:10%;top:18%">✦</span><span class="gold" style="right:12%;top:20%">✧</span>
+          <span class="flower" style="left:9%;top:55%">✿</span><span class="flower" style="right:8%;top:48%">❀</span>
+          <span class="butterfly" style="left:18%;top:28%">🦋</span><span class="butterfly" style="right:18%;top:30%;animation-delay:2s">🦋</span>
+          <span class="gold" style="left:28%;bottom:15%;animation-delay:1s">✧</span><span class="flower" style="right:25%;bottom:16%;animation-delay:2s">✾</span>
+        </div>
+        <div class="cake-table"></div>
+        <div class="real-cake" id="real-cake">
+          <div class="cake-base"></div><div class="cake-upper"></div><div class="cake-topper"></div>
+          <span class="icing-drip d1"></span><span class="icing-drip d2"></span><span class="icing-drip d3"></span><span class="icing-drip d4"></span>
+          <div class="cake-berries"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="cake-candle"></div><div class="cake-flame" id="cake-flame"></div>
+          <div class="cake-cut-line" id="cake-cut-line"></div>
+        </div>
+        <div class="cake-knife" id="cake-knife">🔪</div>
+      </div>
+      <p class="game-instructions" id="game-instructions">Press “Start Cutting”, then swipe across the cake with your finger or mouse!</p>
+      <div class="game-actions">
+        <button class="game-btn" id="start-cutting">🔪 Start Cutting</button>
+        <button class="game-btn secondary" id="reset-cake">↻ Play Again</button>
+      </div>
+      <div class="game-wish" id="birthday-wish" aria-live="polite">Dear Bestie, may your day sparkle with happiness! 💜</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="extra-section" id="birthday-moments">
+ <div class="section-inner">
+  <div class="section-head"><div class="kicker">A little more magic</div><h2>Birthday Queen Energy 👑</h2><p class="lead">A whole universe is cheering for you today.</p></div>
+  <div class="glass-panel extra-grid">
+   <article class="feature-card"><span class="emoji">👑</span><h3>Birthday Queen</h3><p>Wear your invisible crown today. You deserve every sparkle, every smile and every beautiful thing.</p></article>
+   <article class="feature-card"><span class="emoji">🦋</span><h3>Butterfly Garden</h3><p>May your year be full of growth, colour and wonderful new beginnings.</p><button class="premium-btn" id="butterfly-btn">Release butterflies 🦋</button></article>
+   <article class="feature-card"><span class="emoji">🌹</span><h3>Rose Petal Rain</h3><p>A little shower of love and good wishes for your special day.</p><button class="premium-btn" id="petal-btn">Make it rain 🌸</button></article>
+   <article class="feature-card"><span class="emoji">✨</span><h3>Galaxy Mode</h3><p>Turn on the magical night sky and let the stars shine a little brighter.</p><button class="premium-btn" id="galaxy-btn" aria-pressed="false">Toggle galaxy ✨</button></article>
+  </div>
+ </div>
+</section>
+<section class="extra-section" id="mystery-gift">
+ <div class="section-inner">
+  <div class="section-head"><div class="kicker">One last little secret</div><h2>A Mystery Gift for You 🎀</h2><p class="lead">Tap the gift and see what the universe has tucked inside.</p></div>
+  <div class="glass-panel" style="text-align:center">
+   <button id="mystery-box" style="font-size:clamp(5rem,18vw,8rem);background:transparent;box-shadow:none" aria-label="Open mystery gift">🎁</button>
+   <p id="mystery-message" style="color:#ffe5f6;line-height:1.8;min-height:54px">A little surprise is waiting inside…</p>
+  </div>
+ </div>
+</section>
+<section class="extra-section" id="secret-letter">
+ <div class="section-inner">
+  <div class="section-head"><div class="kicker">Sealed with love</div><h2>Your Secret Birthday Letter 💌</h2><p class="lead">Open the envelope to read a message from your Bro.</p></div>
+  <div class="glass-panel" style="text-align:center">
+   <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open birthday letter"><div class="env-body"></div><div class="env-flap"></div><div class="wax">♥</div></div>
+   <button class="premium-btn" id="open-letter">Open my letter 💜</button>
+   <article class="letter-reveal" id="letter-reveal"><h2 style="color:#77436f">Dear Bestie 💜</h2><p id="typed-letter"></p><strong>Your Bro 💜</strong></article>
+  </div>
+ </div>
+</section>
+<section class="extra-section" id="music-section">
+ <div class="section-inner">
+  <div class="section-head"><div class="kicker">A melody for your day</div><h2>Birthday Music Player 🎶</h2><p class="lead">An original little instrumental made with a soft, sparkling melody.</p></div>
+  <div class="glass-panel player" id="music-player">
+   <div class="album">🎂</div><div class="player-info"><strong>Starlight Birthday</strong><small>Original birthday instrumental · Ankita edition</small><div class="visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="player-controls"><button class="premium-btn" id="music-toggle">▶ Play</button><button class="premium-btn" id="music-mute">🔊 Sound on</button></div><label style="display:block;color:#e5d4ec;margin-top:12px;font-size:.85rem">Volume <input id="music-volume" type="range" min="0" max="1" step=".05" value=".35" style="width:100%;accent-color:#e7a6d0"></label></div>
+  </div>
+ </div>
+</section>
+<section class="extra-section" id="make-a-wish">
+ <div class="section-inner">
+  <div class="section-head"><div class="kicker">The universe is listening</div><h2>Make A Wish ✨</h2><p class="lead">Write one wish and send it sparkling into the galaxy.</p></div>
+  <div class="glass-panel"><form class="wish-form" id="wish-form"><input id="wish-input" maxlength="160" placeholder="My birthday wish is…" aria-label="Your birthday wish" required><button class="premium-btn" type="submit">Send my wish ✨</button></form><div id="wish-feedback" aria-live="polite"></div></div>
+ </div>
+</section>
+
+<section class="future-section" id="future-chapter">
+ <div class="section-inner">
+  <div class="section-head">
+   <div class="kicker">The best chapters are still ahead</div>
+   <h2>A Beautiful Future Awaits You, Ankita ✨</h2>
+   <p class="lead">Today is one lovely page in your story. May every page after this be filled with courage, laughter, discoveries and dreams coming true.</p>
+  </div>
+  <div class="future-grid">
+   <article class="future-card"><div class="future-icon">🌱</div><h3>Dreams in Bloom</h3><p>May the goals you are quietly working toward grow into something even more beautiful than you imagined.</p><span class="year">YOUR NEXT CHAPTER</span></article>
+   <article class="future-card"><div class="future-icon">🌍</div><h3>Places & Adventures</h3><p>May new places, kind people and unexpected adventures give you stories you will tell with a smile.</p><span class="year">A WORLD TO EXPLORE</span></article>
+   <article class="future-card"><div class="future-icon">🏆</div><h3>Success & Joy</h3><p>May every effort bring you closer to success, and may you always have time to enjoy how far you have come.</p><span class="year">MADE OF POSSIBILITIES</span></article>
+  </div>
+  <div class="future-console">
+   <div class="kicker">A little message from the future</div>
+   <h2 style="color:#fff;font-size:clamp(1.6rem,4vw,2.35rem)">Choose a Star, Open a Wish 🌟</h2>
+   <p style="color:#dfd0eb;line-height:1.7">Tap a chapter to reveal a wish for the road ahead.</p>
+   <div class="future-tabs" role="group" aria-label="Choose a future chapter">
+    <button type="button" data-future="tomorrow" aria-pressed="true">🌅 Tomorrow</button>
+    <button type="button" data-future="adventure" aria-pressed="false">🧭 Adventures</button>
+    <button type="button" data-future="dreams" aria-pressed="false">💫 Big Dreams</button>
+    <button type="button" data-future="always" aria-pressed="false">💜 Always</button>
+   </div>
+   <p id="future-message" aria-live="polite">Tomorrow is a fresh page, Ankita. May you wake up with hope, move with confidence and find a little magic in the ordinary.</p>
+   <button type="button" class="future-next" id="future-random">Surprise me with another wish ✨</button>
+   <div class="future-quote">“Your story is still being written — and the brightest moments may be the ones you have not met yet.”</div>
+  </div>
+ </div>
+</section>
+
+<section class="extra-section" id="countdown-section">
+ <div class="section-inner"><div class="section-head"><div class="kicker">A moment to remember</div><h2>Keep the Magic Going 💫</h2><p class="lead">Every second is another chance for a beautiful memory.</p></div><div class="glass-panel"><div class="countdown" id="countdown">00 : 00 : 00</div><p style="text-align:center;color:#d7c5e4">Time left in today’s celebration · Your birthday magic is shining right now, and the wishes keep going all year long.</p><div style="text-align:center;margin-top:20px"><button class="premium-btn" id="grand-surprise">LAUNCH THE GRAND SURPRISE 🎆</button></div></div></div>
+</section>
+<section class="extra-section" id="thank-you">
+ <div class="section-inner"><div class="glass-panel" style="text-align:center;padding:clamp(32px,7vw,70px)"><div style="font-size:3rem">💜✨🎂</div><h2>HAPPY BIRTHDAY ANKITA 💜</h2><p style="color:#f1dff0;line-height:1.9">May your days be bright, your dreams come true, and your heart always find a reason to smile. Keep shining, Bestie. The very best is still ahead!</p><div style="font:italic 1.3rem Georgia;color:#f7d58a">With love, Your Bro 💜</div><p style="color:#cbb8d7;margin-top:24px">Thank you for being wonderfully you. 🌷</p></div></div>
+</section>
+
+  <footer>Made with care · A Special Day for Ankita ✨</footer>
+</div>
+
+<script>
+(() => {
+ 'use strict';
+ const $ = id => document.getElementById(id);
+ const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const toast = (msg) => { const el=$('toast'); el.textContent=msg; el.classList.add('show'); setTimeout(()=>el.classList.remove('show'),2600); };
+ const confetti = (count=65) => {
+   if(reduced) return;
+   const palette=['#ffd36b','#f6a6d8','#c6a3ff','#fff0a8','#a9e7ff'];
+   for(let i=0;i<count;i++){const c=document.createElement('span');c.className='game-confetti';c.textContent=['✦','✿','♡','•','✧'][i%5];c.style.left=Math.random()*100+'vw';c.style.color=palette[i%palette.length];c.style.fontSize=(12+Math.random()*19)+'px';c.style.animationDuration=(2.4+Math.random()*2.8)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),5600);}
+ };
+ const fireworks=()=>{if(reduced)return;const palette=['#ffd36b','#f6a6d8','#c6a3ff','#fff0a8','#a9e7ff'];for(let i=0;i<12;i++)setTimeout(()=>{const b=document.createElement('span');b.className='game-burst';b.style.left=(8+Math.random()*84)+'vw';b.style.top=(12+Math.random()*55)+'vh';b.style.color=palette[i%palette.length];b.style.background=palette[i%palette.length];document.body.appendChild(b);setTimeout(()=>b.remove(),1200)},i*150);confetti(90);};
+ // Magical entrance
+ $('open-surprise').addEventListener('click',()=>{$('entrance').classList.add('dismissed');confetti(50);toast('Welcome to your birthday galaxy, Ankita! 💜');});
+ // Existing photo-code lock (original code retained)
+ const form=$('unlock-form'),code=$('code'),gallery=$('gallery'),feedback=$('feedback');
+ form.addEventListener('submit',e=>{e.preventDefault();if(code.value==='192'){gallery.classList.add('show');feedback.textContent='Surprise unlocked! Happy Birthday, Ankita! 💜';gallery.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});confetti(36);}else{feedback.textContent='That code did not match. Try again!';code.value='';code.focus();}});
+ // Photo viewer
+ const photos=[...document.querySelectorAll('.photo img')];let photoIndex=0;
+ function showPhoto(i){photoIndex=(i+photos.length)%photos.length;const im=photos[photoIndex];$('lightbox-img').src=im.src;$('lightbox-img').alt=im.alt;$('lightbox').classList.add('show');}
+ photos.forEach((im,i)=>im.closest('.photo').addEventListener('click',()=>showPhoto(i)));
+ $('close-lightbox').addEventListener('click',()=>$('lightbox').classList.remove('show'));
+ $('lightbox').addEventListener('click',e=>{if(e.target===$('lightbox'))$('lightbox').classList.remove('show')});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')$('lightbox').classList.remove('show');if($('lightbox').classList.contains('show')&&e.key==='ArrowRight')showPhoto(photoIndex+1);if($('lightbox').classList.contains('show')&&e.key==='ArrowLeft')showPhoto(photoIndex-1);});
+ // Cake swipe game
+ const field=$('cake-playfield'),cake=$('real-cake'),knife=$('cake-knife'),start=$('start-cutting'),reset=$('reset-cake'),hint=$('game-instructions'),score=$('cake-score'),progress=$('cake-progress'),line=$('cake-cut-line'),wish=$('birthday-wish');
+ let active=false,done=false,drawing=false,sx=0,sy=0,moved=0;
+ const point=e=>{const r=field.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top};};
+ const setKnife=p=>{knife.style.left=(p.x-20)+'px';knife.style.top=(p.y-28)+'px';};
+ function begin(){if(done)resetGame();active=true;field.classList.add('cutting');start.disabled=true;start.textContent='Swipe across the cake!';hint.textContent='Drag across the cake from one side to the other ✨';}
+ function down(e){if(!active||done)return;const p=point(e);drawing=true;sx=p.x;sy=p.y;moved=0;setKnife(p);try{field.setPointerCapture(e.pointerId)}catch(_){}}
+ function move(e){if(!drawing||!active||done)return;const p=point(e);setKnife(p);const dx=p.x-sx,dy=p.y-sy;moved=Math.max(moved,Math.hypot(dx,dy));const pct=Math.min(100,Math.round(moved/2.0));progress.style.width=pct+'%';if(pct>25)line.classList.add('show');if(pct>=100&&Math.abs(dy)<field.clientHeight*.55)finish();}
+ function finish(){if(done)return;done=true;active=false;drawing=false;field.classList.remove('cutting');line.classList.add('show');cake.animate([{transform:'translateY(18px) scale(1)'},{transform:'translateY(18px) scale(1.05)'},{transform:'translateY(18px) scale(1)'}],{duration:650,easing:'ease-out'});$('cake-flame').style.opacity='0';score.textContent='Slices: 1 / 1';progress.style.width='100%';hint.textContent='Perfect cut! Your birthday celebration starts now! 🎉';wish.textContent='Happy Birthday, Bestie! May every wish come true. With love, Your Bro 💜';start.textContent='🎉 Cake Cut Successfully!';start.disabled=true;const slice=document.createElement('span');slice.className='cake-slice';slice.style.cssText='left:52%;top:44%;opacity:1';field.appendChild(slice);requestAnimationFrame(()=>slice.classList.add('fly'));setTimeout(()=>slice.remove(),1100);fireworks();playMusic(true);toast('Cake cut! Let the celebration begin! 🎂');}
+ function resetGame(){active=done=drawing=false;moved=0;field.classList.remove('cutting');line.classList.remove('show');$('cake-flame').style.opacity='1';progress.style.width='0%';score.textContent='Slices: 0 / 1';wish.textContent='Dear Bestie, may your day sparkle with happiness! 💜';hint.textContent='Press “Start Cutting”, then swipe across the cake!';start.disabled=false;start.textContent='🔪 Start Cutting';}
+ start.addEventListener('click',begin);reset.addEventListener('click',resetGame);field.addEventListener('pointerdown',down);field.addEventListener('pointermove',move);field.addEventListener('pointerup',()=>drawing=false);field.addEventListener('pointercancel',()=>drawing=false);
+ // Butterflies and rose petals
+ $('butterfly-btn').addEventListener('click',()=>{for(let i=0;i<8;i++){const b=document.createElement('span');b.className='butterfly';b.textContent='🦋';b.style.top=(10+Math.random()*75)+'vh';b.style.animationDelay=(Math.random()*2)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),13000)}});
+ $('petal-btn').addEventListener('click',()=>{if(reduced)return;for(let i=0;i<28;i++){const p=document.createElement('span');p.className='petal';p.textContent=['🌸','🌹','✿'][i%3];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),10500)}});
+ $('galaxy-btn').addEventListener('click',()=>{document.body.classList.toggle('galaxy-on');const on=document.body.classList.contains('galaxy-on');$('galaxy-btn').setAttribute('aria-pressed',String(on));document.querySelector('.stars').style.opacity=on?'1':'.45';toast(on?'Galaxy mode activated ✨':'Galaxy mode off');});
+ // Mystery gift
+ let giftOpened=false;$('mystery-box').addEventListener('click',()=>{if(giftOpened)return;giftOpened=true;$('mystery-box').textContent='💝';$('mystery-message').textContent='Your real gift is this: never forget how special, capable and loved you are. Keep dreaming big, Ankita. The world is waiting for your sparkle! 💜';fireworks();});
+ // Letter envelope and typing animation
+ const letterText='Happy Birthday, Ankita! I hope your day is filled with laughter, peace, and all the little things that make your heart happy. May you keep growing, reaching your dreams, and discovering how much wonderful life has waiting for you. I wish you success in every new adventure, kind people beside you, courage for every challenge, and memories that make you smile for years. Never stop believing in yourself, Bestie. You deserve a future as bright and beautiful as your heart.';
+ let letterOpened=false;
+ function openLetter(){if(letterOpened)return;letterOpened=true;$('envelope').classList.add('open');$('letter-reveal').classList.add('show');const out=$('typed-letter');let i=0;const step=()=>{if(i<letterText.length){out.textContent+=letterText.slice(i,i+3);i+=3;setTimeout(step,reduced?0:28)}};step();}
+ $('open-letter').addEventListener('click',openLetter);$('envelope').addEventListener('click',openLetter);$('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+ // Original procedural birthday instrumental using Web Audio (no copyrighted recording)
+ let audioCtx=null,master=null,musicTimer=null,musicStep=0,musicPlaying=false,muted=false;
+ const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,880,783.99,659.25,587.33];
+ function note(freq,duration=0.34){if(!audioCtx||!master)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(0.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.12,audioCtx.currentTime+.025);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+duration);osc.connect(gain);gain.connect(master);osc.start();osc.stop(audioCtx.currentTime+duration+.03);}
+ function playMusic(auto=false){if(!audioCtx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){toast('Audio is not supported in this browser.');return;}audioCtx=new AC();master=audioCtx.createGain();master.gain.value=muted?0:Number($('music-volume').value);master.connect(audioCtx.destination);}if(audioCtx.state==='suspended')audioCtx.resume();if(musicPlaying&&!auto){stopMusic();return;}musicPlaying=true;$('music-player').classList.add('playing');$('music-toggle').textContent='❚❚ Pause';if(musicTimer)clearInterval(musicTimer);note(392,.5);musicTimer=setInterval(()=>{note(melody[musicStep%melody.length],.32);if(musicStep%4===0)note(melody[musicStep%melody.length]/2,.45);musicStep++;},390);}
+ function stopMusic(){musicPlaying=false;if(musicTimer)clearInterval(musicTimer);musicTimer=null;$('music-player').classList.remove('playing');$('music-toggle').textContent='▶ Play';}
+ $('music-toggle').addEventListener('click',()=>musicPlaying?stopMusic():playMusic());$('music-mute').addEventListener('click',()=>{muted=!muted;if(master)master.gain.setTargetAtTime(muted?0:Number($('music-volume').value),audioCtx.currentTime,.04);$('music-mute').textContent=muted?'🔇 Muted':'🔊 Sound on';});$('music-volume').addEventListener('input',e=>{if(master&&!muted)master.gain.setTargetAtTime(Number(e.target.value),audioCtx.currentTime,.04);});
+ // Wish-to-star interaction
+ $('wish-form').addEventListener('submit',e=>{e.preventDefault();const value=$('wish-input').value.trim();if(!value)return;const star=document.createElement('span');star.className='wish-star';star.textContent='🌟';star.style.position='fixed';star.style.left='50%';star.style.bottom='16%';star.style.zIndex='200';document.body.appendChild(star);setTimeout(()=>star.remove(),4000);$('wish-feedback').textContent='Your wish is on its way to the stars. May it find its way to you! 💫';$('wish-input').value='';confetti(25);});
+ // Countdown to local midnight: a live celebration clock, without assuming Ankita's birth date.
+ function tick(){const now=new Date(),next=new Date(now);next.setHours(24,0,0,0);let ms=next-now;const h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000);$('countdown').textContent=[h,m,sec].map(n=>String(n).padStart(2,'0')).join(' : ');}
+ tick();setInterval(tick,1000);
+
+ // Future chapter: accessible wish selector and surprise message.
+ const futureWishes = {
+  tomorrow: [
+   'Tomorrow is a fresh page, Ankita. May you wake up with hope, move with confidence and find a little magic in the ordinary.',
+   'May tomorrow bring one good surprise, one reason to laugh and one small step toward a dream you treasure.'
+  ],
+  adventure: [
+   'May your future passport collect beautiful memories, your camera catch golden moments and your heart stay curious.',
+   'May every new road lead you to kind souls, wonderful discoveries and stories worth remembering.'
+  ],
+  dreams: [
+   'May your hard work meet the right opportunities. Keep believing in your talent — your dreams deserve your courage.',
+   'May the goals that feel far away today become the achievements you celebrate with a grateful heart.'
+  ],
+  always: [
+   'No matter how much life changes, may you always have friendship, peace, laughter and people who cheer for you.',
+   'May you never forget how special you are. Keep shining in your own way, today and in every year to come.'
+  ]
+ };
+ const futureMessage=$('future-message');
+ const futureButtons=[...document.querySelectorAll('[data-future]')];
+ function showFutureWish(key, random=false){
+  const choices=futureWishes[key]||futureWishes.tomorrow;
+  let next=choices[Math.floor(Math.random()*choices.length)];
+  if(random && choices.length>1 && next===futureMessage.textContent) next=choices[(choices.indexOf(next)+1)%choices.length];
+  futureMessage.animate?.([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:reduced?0:420,easing:'ease-out'});
+  futureMessage.textContent=next;
+  futureButtons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.future===key)));
+ }
+ futureButtons.forEach(btn=>btn.addEventListener('click',()=>showFutureWish(btn.dataset.future)));
+ $('future-random').addEventListener('click',()=>{
+  const keys=Object.keys(futureWishes),key=keys[Math.floor(Math.random()*keys.length)];
+  showFutureWish(key,true);confetti(18);
+ });
+
+ $('grand-surprise').addEventListener('click',()=>{fireworks();confetti(120);toast('HAPPY BIRTHDAY ANKITA! You are a star! 💜');$('thank-you').scrollIntoView({behavior:reduced?'auto':'smooth'});});
+ // Ambient greeting petals, kept deliberately sparse for mobile performance.
+ if(!reduced){setTimeout(()=>{const b=document.createElement('span');b.className='butterfly';b.textContent='🦋';b.style.top='30vh';document.body.appendChild(b);setTimeout(()=>b.remove(),13000)},1800);}
+})();
+</script>
+</body>
+</html>
